@@ -10,13 +10,13 @@ AddDefaultCharset UTF-8
   AddType "application/xml; charset=utf-8" .xml
 </IfModule>
 
-# Force text/plain UTF-8 for llms.txt and llms-full.txt
-<FilesMatch "^llms(-full)?\.txt$">
+# Force text/plain UTF-8 for crawler text files
+<FilesMatch "^(robots|llms(-full)?)\.txt$">
   ForceType "text/plain; charset=utf-8"
 </FilesMatch>
 
 <IfModule mod_headers.c>
-  <FilesMatch "^llms(-full)?\.txt$">
+  <FilesMatch "^(robots|llms(-full)?)\.txt$">
     Header set Content-Type "text/plain; charset=utf-8"
   </FilesMatch>
 
@@ -61,6 +61,10 @@ AddDefaultCharset UTF-8
   RewriteCond %{HTTP_HOST} ^waddatdrinks\.com$ [NC]
   RewriteRule ^(.*)$ https://waddatdrinks.com/$1 [R=301,L,QSA]
 
+  # Redirect only browser requests for explicit index files, not DirectoryIndex subrequests.
+  RewriteCond %{THE_REQUEST} "\s/+((?:our-story/|wholesale/|guides/what-is-jamaican-sorrel/|product/[^/]+/)?)index\.html[?\s]" [NC]
+  RewriteRule ^((?:our-story/|wholesale/|guides/what-is-jamaican-sorrel/|product/[^/]+/)?)index\.html$ /$1 [R=301,L]
+
   # 3. Direct Legacy Product Slugs (Prevent redirect chains)
   RewriteRule ^product/ginger-shot/?$ /product/ginger/ [R=301,L]
   RewriteRule ^product/irish-moss-guava-banana/?$ /product/Lemonade/ [R=301,L]
@@ -78,13 +82,6 @@ AddDefaultCharset UTF-8
   RewriteCond %{REQUEST_FILENAME} -d
   RewriteRule ^ - [L]
 
-  # 6. Clean product URLs without trailing slash
-  RewriteCond %{DOCUMENT_ROOT}/product/$1/index.html -f
-  RewriteRule ^product/([^/]+)/?$ /product/$1/index.html [L]
-
-  # 7. Clean 404 route
-  RewriteRule ^404/?$ /404.html [L]
-
-  # 8. Fallback non-existent requests to custom 404 page
-  RewriteRule . /404.html [L]
+  # Unknown paths use the ErrorDocument with an HTTP 404 status.
+  RewriteRule ^ - [R=404,L]
 </IfModule>

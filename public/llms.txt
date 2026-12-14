@@ -1,32 +1,16 @@
 # Waddat Drinks
 
-> Waddat Drinks is a beverage brand crafting authentic Jamaican-inspired bottled fruit drinks and sea moss tonics. Rooted in Caribbean family heritage, our recipes use natural ingredients, real fruits, citrus, herbs, and spices, with zero artificial preservatives.
+> Waddat Drinks makes five Jamaican-inspired drinks in 330ml bottles. Customers can find the range through selected stockists. Retailers and wholesalers can enquire through the trade page.
 
-Waddat Drinks brings traditional Caribbean refreshment to modern lifestyles. From bold Ginger and spiced Sorrel to refreshing Lemonade, Pineapple Sea Moss, and Soursop Sea Moss tonics, every drink is made with recipes inspired by Jamaican family heritage.
+- [Drinks and where to buy](https://waddatdrinks.com/#map)
+- [Wholesale enquiries and trade information](https://waddatdrinks.com/wholesale/)
+- [Our story](https://waddatdrinks.com/our-story/)
+- [What is Jamaican sorrel drink?](https://waddatdrinks.com/guides/what-is-jamaican-sorrel/)
 
-## Product Range
+## The range
 
-- [Ginger](https://waddatdrinks.com/product/ginger/): Bold warmth of real ginger paired with bright lemon and a mellow touch of honey.
-- [Sorrel](https://waddatdrinks.com/product/sorrel-drink/): Lively twist on a Jamaican favourite with tangy sorrel (hibiscus), warming ginger, and bright lemon. Sweet, tart, and spiced.
-- [Lemonade](https://waddatdrinks.com/product/Lemonade/): Vibrant island lemonade pairing the lively tang of lemon with mellow honey.
-- [Pineapple Sea Moss](https://waddatdrinks.com/product/Pineapple-Sea-Moss/): Tropical pineapple sweetness blended with ocean-harvested sea moss, lemon, and honey for a smooth, refreshing drink.
-- [Soursop Sea Moss](https://waddatdrinks.com/product/Soursop-Sea-Moss/): Mellow tropical sweetness of real soursop paired with sea moss, lifted by bright lemon and honey.
-
-## Brand & Company
-
-- [Homepage](https://waddatdrinks.com/): Official homepage featuring our full drink collection, brand story, stockist information, and trade enquiries.
-- [Our Story](https://waddatdrinks.com/our-story/): Jamaican family heritage, generational recipes, and values behind Waddat Drinks.
-- [Wholesale & Stockist Enquiries](https://waddatdrinks.com/#wholesale): Trade enquiry form and wholesale information for retailers, cafes, restaurants, and distributors.
-- [Trade Brochure](https://waddatdrinks.com/Waddat%20Drinks%20Trade%20Brochure%202026.pdf): Official downloadable PDF brochure detailing bottle specs, packaging, and wholesale trade info.
-
-## Key Product Information
-
-- Natural ingredients: real ginger root, sorrel (hibiscus flowers), real lemons, pineapple juice, soursop fruit, and wildcrafted sea moss
-- Naturally sweetened with honey or raw cane sugar depending on the recipe
-- Ready to drink in 330ml bottles; best enjoyed chilled (shake well before drinking)
-- Free from artificial preservatives, artificial colors, and synthetic flavorings
-- Vegan friendly options (Sorrel) and honey-sweetened varieties (Ginger, Lemonade, Pineapple Sea Moss, Soursop Sea Moss)
-
-## Optional
-
-- [Full LLM Context (llms-full.txt)](https://waddatdrinks.com/llms-full.txt): Comprehensive context including full ingredient profiles, brand history, trade specifications, and FAQs.
+- [Sorrel](https://waddatdrinks.com/product/sorrel-drink/): Tangy hibiscus, warming ginger and lemon.
+- [Ginger](https://waddatdrinks.com/product/ginger/): Bold ginger with lemon and honey.
+- [Lemonade](https://waddatdrinks.com/product/Lemonade/): Bright lemon with mellow honey.
+- [Pineapple Sea Moss](https://waddatdrinks.com/product/Pineapple-Sea-Moss/): Tropical pineapple paired with sea moss, lemon and honey.
+- [Soursop Sea Moss](https://waddatdrinks.com/product/Soursop-Sea-Moss/): Mellow soursop paired with sea moss, lemon and honey.

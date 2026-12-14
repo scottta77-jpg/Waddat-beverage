@@ -64,6 +64,8 @@ export default defineConfig({
     rollupOptions: {
       input: {
         main: resolve(import.meta.dirname, 'index.html'),
+        wholesale: resolve(import.meta.dirname, 'wholesale/index.html'),
+        'guide-sorrel': resolve(import.meta.dirname, 'guides/what-is-jamaican-sorrel/index.html'),
         'our-story': resolve(import.meta.dirname, 'our-story/index.html'),
         404: resolve(import.meta.dirname, '404.html'),
         'product-sorrel-drink': resolve(import.meta.dirname, 'product/sorrel-drink/index.html'),
